@@ -1,0 +1,17 @@
+﻿namespace TaskManagementApi.Dtos
+{
+    public class CreateTaskDTO
+    {
+        public string Title { get; set; }
+
+        public string Description { get; set; }
+
+        public int ProjectId { get; set; }
+
+        public int AssignedUserId { get; set; }
+
+        public DateTime DueDate { get; set; }
+
+        public int Priority { get; set; }
+    }
+}
